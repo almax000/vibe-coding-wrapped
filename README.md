@@ -4,9 +4,9 @@
 
 Your time with coding agents, as a short film with music: a fair at night, in one long shot. It is a skill. Your own agent reads the logs on your computer, counts, and renders the film.
 
-![Six moments of the film](docs/film-en.jpg)
+[![Watch the film on YouTube](docs/play-en.jpg)](https://www.youtube.com/watch?v=5CVKOIFqwAo)
 
-*The numbers in these pictures are invented. Yours come from your logs.*
+*This one is my own film, 94 seconds long, with my real numbers.*
 
 ## Get your film
 
@@ -28,9 +28,17 @@ It needs Python 3.10+, Node 20+, Chrome or Chromium, and ffmpeg. Your agent chec
 
 ## What is counted
 
+These are all the scenes there are. Your film has up to 13 of them, the ones your numbers are best at.
+
+![All the scenes of the film](docs/scenes-en.jpg)
+
+*The numbers in this picture and in the next one are invented. Yours come from your logs.*
+
 - **Agents:** Claude Code, Codex, Pi, OpenCode, Gemini CLI, Hermes, ZCode and Qoder leave logs that can be read. If you have used another one, tell your agent from when to when.
 - **Work:** hours, tokens by model, projects, subagents, commits, and pull requests if you let it ask GitHub.
 - **Your title:** one of ten, each for one strength, with the figure you earned it with. If you have earned several, pick the one for the film.
+
+![The ten titles](docs/titles-en.jpg)
 
 Three weeks with one agent make a whole film too. The film leaves out what there are no figures for.
 

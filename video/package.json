@@ -1,0 +1,17 @@
+{
+  "name": "vibe-coding-wrapped-film",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Checks and renders a recap film: headless Chrome draws the frames, ffmpeg encodes them",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1"
+  },
+  "//": "postinstall deletes the agent skills that come with playwright-core: an agent that looks through this folder would take them for its own",
+  "scripts": {
+    "postinstall": "node -e \"fs.rmSync('node_modules/playwright-core/lib/tools/skills', { recursive: true, force: true })\""
+  }
+}

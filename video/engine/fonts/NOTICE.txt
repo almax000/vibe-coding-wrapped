@@ -1,0 +1,7 @@
+The fonts in this folder are under the SIL Open Font License 1.1; their licences
+are next to them. zero-pixel.woff2, zero-pixel-prop.woff2 and
+zero-mono.woff2 are modified versions, named VCW Zero Pixel, VCW Zero Pixel Prop
+and VCW Zero Mono: one glyph each, put in the place of the digit 0. In the first
+and the last it is the letter O of Fusion Pixel (monospaced) and of JetBrains
+Mono, in the second the digit 0 of Fusion Pixel (proportional) without the mark
+inside it.
